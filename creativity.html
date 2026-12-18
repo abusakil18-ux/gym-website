@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<!-- This Final project was created by Abu Sakil-->
+<html lang="en">
+
+<head>
+    <title>Bar & Ground Athletic</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Francois+Onefamily=Roboto+Slab&display=swap" rel="stylesheet">
+    <script src="JS/script.js" defer></script> 
+</head>
+
+<body>
+    <div id="container">
+        <header>
+            <a href="about.html"> <img src="images/logo.jpg" alt="Bar & Ground Athletic home" width="100"></a>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="registration.html">registration form</a></li>
+                <li><a href="creativity.html" class="active">creativity</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main>
+        <section>
+            <h1>random exercise</h1>
+            <p>click on pick an exercise, to select a exercise</p>
+            <img src="images/exercising.jpg" alt="an example of what exercise look like" width="300">
+
+            <button type="button" id="pickbtn">Pick an exercise</button>
+            <p id="exerciseText">Exercise</p>
+        </section>
+
+        <script>
+            const exercise = [
+                "push-ups - 3 sets of 5 reps",
+                "squat - 3 sets of 5 reps",
+                "one hand dumbbell row - 5 sets of 2 reps",
+                "plank - 2 sets of 30 seconds"
+            ];
+
+            const button = document.getElementById("pickbtn");
+            const output = document.getElementById("exerciseText");
+
+            button.addEventListener("click", function() {
+                const randomIndex = Math.floor(Math.random()* exercise.length);
+                output.textContent = exercise[randomIndex];
+            });
+        </script>
+    </main>
+
+     <!-- The Footer section and image sources-->
+        <footer>
+            <p class="credits">Hero and all other images by
+                <a href="https://unsplash.com/photos"
+                target="_blank" rel="noopener">jane doe</a> on unsplash (unsplash License).</p>
+
+            <p>&copy; Copyright 2026. All rights reserved.</p>
+            <p><a href="mailto:barandgroup@club.net">Contact us</a></p>
+        </footer>
+</body>
+</html>

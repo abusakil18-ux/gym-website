@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!--- This Final project was created by Abu Sakil-->
+<html lang="en">
+
+<head>
+    <title>Bar & Ground Athletic</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Francois+Onefamily=Roboto+Slab&display=swap" rel="stylesheet">
+    <script src="JS/script.js" defer></script> 
+</head>
+
+<body>
+    <div id="container">
+        <header>
+            <a href="about.html"> <img src="images/logo.jpg" alt=" home logo" width="100"></a>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="registration.html" class="active">registration form</a></li>
+                <li><a href="creativity.html">creativity</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div id="hero" class="tablet-desktop">
+        <h2>Welcome to Bar & Ground Athletic</h2>
+        <p>A judgement free and open to all gym</p>
+        <img src="images/Hero.image.jpg" alt="a trainer helping a client lift weight" height="200" width="200">
+    </div>
+
+
+    <main class="page-main">
+        <form id="membership-form" class="form-card" novalidate>
+        <h2>Membership Registration</h2>
+
+        <section>
+            <h2>Membership plans</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <Th>Plan</Th>
+                        <th>monthly price</th>
+                        <th>Cancellation policy</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Basic</td>
+                        <td>$20/mo</td>
+                        <td>14 day notice, fees applies</td>
+                    </tr>
+                    <tr>
+                        <td>premium</td>
+                        <td>$35/mo</td>
+                        <td>14 day notice, fees applies</td>
+                    </tr>
+                    <tr>
+                        <td>VIP</td>
+                        <td>$60/mo</td>
+                        <td>14 day notice, fees applies</td>
+                    </tr>
+                    <tr>
+                        <td>nutrition plan</td>
+                        <td>$15</td>
+                        <td>No Refund after purchase</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <div class="form-group">
+            <label for="first-name">First name:</label>
+            <input type="text" id="first-name" placeholder="first-name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="last-name">last name:</label>
+            <input type="text" id="last-name" placeholder="last-name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="club@mail.com" required>
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password:</label>
+            <input type="password" id="password" placeholder="8 character required" required>
+        </div>
+
+        <div>
+            <fieldset>
+                <legend>Membership</legend>
+
+                <p>
+                    <label for="plan">Membership type</label>
+                    <select id="plans" name="plan" required>
+                        <option value="">choose a plan</option>
+                        <option value="basic">Basic ($20/mo)</option>
+                        <option value="premium">Premium ($35/mo)</option>
+                        <option value="vip">VIP ($60/mo)</option>
+                        <option value="nutrition plan">Nutrictions plan ($15)</option>
+                    </select>
+                </p>
+            </fieldset>
+        </div>
+
+        <button type="submit" class="submit-btn">Register</button>
+    </form>
+
+    </main>
+
+    <!-- The Footer section and image sources-->
+        <footer>
+            <p class="credits">Hero and all other images by
+                <a href="https://unsplash.com/photos"
+                target="_blank" rel="noopener">jane doe</a> on unsplash (unsplash License).</p>
+
+            <p>&copy; Copyright 2026. All rights reserved.</p>
+            <p><a href="mailto:barandgroup@club.net">Contact us</a></p>
+        </footer>
+</body>
+</html>
